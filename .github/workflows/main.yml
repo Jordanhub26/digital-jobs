@@ -1,0 +1,57 @@
+name: Find digital jobs
+
+on:
+  schedule:
+    - cron: "17 10,20 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - .github/workflows/main.yml
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: find-digital-jobs
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Search for jobs
+        id: search
+        if: github.event_name != 'push' || hashFiles('jobs.json') == ''
+        run: python3 find_jobs.py
+
+      - name: Save the results
+        if: steps.search.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs.json
+          git diff --cached --quiet || git commit -m "Update jobs"
+          git pull --rebase
+          git push
+
+      - name: Prepare the website
+        run: |
+          mkdir _site
+          cp index.html jobs.json _site/
+
+      - uses: actions/upload-pages-artifact@v5
+
+      - name: Publish the website
+        id: deploy
+        uses: actions/deploy-pages@v5
