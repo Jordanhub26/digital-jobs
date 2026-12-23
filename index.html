@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Remote digital media jobs</title>
+<style>
+/* Colors: change these to change the whole page */
+:root{color-scheme:dark;
+--black:#04060c;--panel:#0a1020;--navy:#0d1f4d;--line:#1d2c55;--blue:#2459e8;--glow:#7ea6ff;--white:#ffffff;--text:#e6ecfb;--soft:#a5b3d3}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--black);color:var(--text);font:16px/1.55 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:0 18px}p{margin:4px 0}.soft{color:var(--soft)}a{color:var(--glow)}
+.num{font-family:"Cascadia Mono",Consolas,ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+
+/* Top: headline above a timeline of the real jobs */
+header{background:linear-gradient(180deg,var(--navy),var(--black) 92%);border-bottom:1px solid var(--line);padding:44px 0 26px}
+h1{margin:0 0 10px;max-width:14em;color:var(--white);font-size:clamp(1.9rem,5.2vw,3.1rem);line-height:1.06;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+.line{margin-top:26px;border:1px solid var(--line);background:var(--black)}
+.track,.scale{display:grid;grid-template-columns:148px 1fr;align-items:stretch}
+.track{width:100%;padding:0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;color:var(--text);text-align:left;font:inherit;cursor:pointer}
+.track:hover{background:var(--panel)}.track[aria-pressed=true]{background:var(--navy)}
+.name{padding:9px 12px;border-right:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;font-size:.92rem;font-weight:600;white-space:nowrap}
+.name b{color:var(--glow);font-weight:500}
+.lane{position:relative;min-height:38px;overflow:hidden;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/14 - 1px),rgba(126,166,255,.13) calc(100%/14 - 1px) calc(100%/14))}
+.clip{position:absolute;bottom:7px;width:calc(100%/14 - 5px);background:var(--blue);border-top:2px solid var(--glow)}
+.clip.today{background:var(--white);border-top-color:var(--white)}
+.scale{font-size:.78rem;color:var(--soft)}.scale div{padding:5px 12px;display:flex;justify-content:space-between}.scale div+div{padding:5px 4px}
+
+/* Controls */
+input,select,button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:9px 13px;max-width:100%}
+button,select{cursor:pointer}button:hover,select:hover{border-color:var(--glow)}
+:focus-visible{outline:2px solid var(--white);outline-offset:2px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--blue)}
+#q{width:100%;margin-top:24px;padding:15px 18px;font-size:1.08rem;background:var(--panel)}#q::placeholder{color:var(--soft);opacity:1}
+.row{display:flex;gap:10px 12px;flex-wrap:wrap;align-items:center;margin:14px 0}.row label{display:flex;gap:8px;align-items:center}
+.tabs{gap:0;border-bottom:1px solid var(--line)}.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:10px 14px;color:var(--soft)}
+.tabs button:hover{color:var(--white)}.tabs button[aria-pressed=true]{color:var(--white);border-color:var(--blue);font-weight:600}
+details{border:1px solid var(--line);border-radius:4px;background:var(--panel);padding:12px 16px;margin:12px 0}summary{cursor:pointer;font-weight:600}
+.pill{padding:7px 13px;border:1px solid var(--line);border-radius:4px;text-decoration:none;background:var(--black)}.pill:hover{border-color:var(--glow)}
+
+/* Jobs */
+.area{margin:40px 0 4px;color:var(--white);font-size:1.35rem;letter-spacing:-.01em}
+article{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}
+article>div:first-child{flex:1 1 420px;min-width:0}h2,h3{margin:0}h3{color:var(--white);font-size:1.16rem;line-height:1.3;overflow-wrap:anywhere}
+article ul{margin:8px 0 0;padding-left:18px;font-size:.92rem;color:var(--soft)}
+.tag{display:inline-block;margin:6px 6px 2px 0;padding:1px 8px;border:1px solid var(--line);border-radius:3px;font-size:.8rem;font-weight:600}
+.tag.new{background:var(--white);border-color:var(--white);color:var(--black)}.tag.good{background:var(--blue);border-color:var(--blue);color:var(--white)}
+.pay{color:var(--white);font-weight:600}.skills{font-size:.94rem;margin-top:6px}
+.acts{display:flex;flex-direction:column;gap:9px;flex:0 0 166px}
+.acts a{padding:11px 14px;border-radius:4px;background:var(--blue);color:var(--white);font-weight:600;text-align:center;text-decoration:none}.acts a:hover{background:var(--white);color:var(--black)}
+.warn{margin:14px 0;padding:10px 14px;border:1px solid var(--glow);border-radius:4px}
+footer{margin:44px 0 70px;font-size:.92rem;color:var(--soft)}
+@media(max-width:600px){header{padding-top:30px}.track,.scale{grid-template-columns:132px 1fr}.name{padding:9px 8px;font-size:.84rem}.acts{flex:1 1 100%}.tabs button{padding:9px 10px}}
+@media(prefers-reduced-motion:no-preference){.clip{animation:in .5s ease-out both}@keyframes in{from{transform:scaleY(0);transform-origin:bottom}}}
+.clip{transform-origin:bottom}
+</style></head><body>
+<header><div class="wrap">
+<h1>Remote digital media jobs for early careers</h1>
+<p class="soft">Social media first, then marketing, content, video, web and eLearning. This page only shows jobs. It never applies for you.</p>
+<p class="soft" id="when">Loading jobs...</p>
+<div class="line" id="timeline" role="group" aria-label="Jobs by area and day posted. Choose an area to show only those jobs."></div>
+</div></header>
+<main class="wrap">
+<div id="problems"></div>
+<input id="q" type="search" placeholder="Search title, company or skill" aria-label="Search jobs">
+<div class="row tabs" id="tabs"></div>
+<div class="row">
+<select id="days" aria-label="How recent"><option value="14">Posted in the last 14 days</option><option value="7">Posted in the last 7 days</option><option value="3">Posted in the last 3 days</option></select>
+<select id="type" aria-label="Job type"><option value="">All job types</option><option>Full time</option><option>Part time</option><option>Internship</option><option>Contract</option></select>
+<select id="sort" aria-label="Sort jobs"><option value="area">By area, best skill match first</option><option value="new">Newest first</option><option value="skills">Best skill match first</option><option value="pay">Highest pay first</option></select>
+</div>
+<div class="row">
+<label><input type="checkbox" id="entry"> Entry level only</label>
+<label><input type="checkbox" id="strong"> Strong matches only</label>
+<label><input type="checkbox" id="paid"> Pay listed only</label>
+</div>
+<details><summary>Search these sites too</summary>
+<p class="soft">These sites do not share their jobs with other pages, so the buttons open them. Handshake needs a student login.</p>
+<div class="row" id="more"></div></details>
+<details><summary>Settings and backup</summary>
+<p class="soft">Your saved and applied jobs stay in this browser. They are never sent to GitHub or shown to other visitors.</p>
+<div class="row"><label>My state <select id="state"></select></label><button id="backup">Download a backup</button><label>Load a backup <input type="file" id="file" accept=".json"></label><button id="clear">Clear my marks</button></div>
+<p id="loaded" role="status"></p></details>
+<p id="count" class="soft" role="status"></p>
+<div id="list"></div>
+<footer><p>Entry level means the ad asks for up to 1 year of experience, or it is an internship or a junior, assistant, coordinator or associate role asking for up to 2. Early career means up to 3 years, or the ad does not say. Strong match means at least 5 matching skills. These labels are a guide, so read the ad before applying.</p>
+<p>Some listings come from <a href="https://himalayas.app">Himalayas</a> and <a href="https://jobicy.com">Jobicy</a>. Their buttons open the listing on those sites.</p></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), KEY="digital-job-page";
+const STATES="AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(" ");
+const AREAS=[["social","Social media"],["marketing","Marketing"],["content","Content"],["video","Video"],["web","Web and UX"],["learning","eLearning"]];
+const TABS=[["todo","To review"],["saved","Saved"],["applied","Applied"],["rejected","Rejected"],["nogo","Not interested"],["all","All open jobs"]];
+const blank=()=>({marks:{},kept:{},state:"",view:"todo",days:"14",area:""});
+let data={jobs:{},problems:[]}, mine=blank();
+try{mine=Object.assign(mine,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(mine))}catch(e){$("loaded").textContent="This browser is not saving your marks. Try Chrome or Edge, and not a private window."}};
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const back=n=>{const d=new Date();d.setDate(d.getDate()-n);return iso(d)};
+const day=v=>v?new Date(v+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric"}):"date not given";
+const money=(n,u)=>"$"+n.toLocaleString("en-US",u==="hour"&&n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{maximumFractionDigits:0});
+const pay=j=>j.pay_low==null?"Pay not listed":(j.pay_low===j.pay_high?money(j.pay_low,j.pay_unit):`${money(j.pay_low,j.pay_unit)} to ${money(j.pay_high,j.pay_unit)}`)+(j.pay_unit==="hour"?" an hour":" a year");
+const yearly=j=>(j.pay_high||0)*(j.pay_unit==="hour"?2080:1);
+function stateCheck(j){const s=mine.state;if(!s)return"ok";
+ if((j.out||[]).includes(s)||(j.only||[]).length&&!j.only.includes(s))return"no";
+ return(j.listed||[]).length&&!j.listed.includes(s)?"maybe":"ok"}
+function picker(tabs,value,label,change){const s=el("select");s.setAttribute("aria-label",label);tabs.forEach(([v,n])=>{const o=el("option",n);o.value=v;s.append(o)});s.value=value;s.onchange=()=>change(s.value);return s}
+function openLink(link){const o=el("a","Open job");o.href=link;o.target="_blank";o.rel="noopener noreferrer";return o}
+function jobCard(x){const j=x.job,a=el("article"),d=el("div");d.append(el("h3",j.title),el("p",j.company));
+ const t=el("p");if(x.fresh)t.append(el("span","New","tag new"));if(j.match)t.append(el("span","Strong match","tag good"));t.append(el("span",j.level,"tag"),el("span",j.type,"tag"));
+ d.append(t,el("p",pay(j),"pay"),el("p",`Posted ${day(j.posted)} · ${j.place} · via ${j.via}`,"soft"));
+ if(j.skills.length)d.append(el("p",`Your skills it mentions: ${j.skills.join(", ")}`,"skills"));
+ if(j.extras.length)d.append(el("p",`Also mentions: ${j.extras.join(", ")}`,"skills soft"));
+ if(x.notes.length){const u=el("ul");x.notes.forEach(n=>u.append(el("li",n)));d.append(u)}
+ const acts=el("div",null,"acts");if(/^https:\/\//.test(j.link))acts.append(openLink(j.link));
+ acts.append(picker(TABS.slice(0,5),x.status,"Your status for "+j.title,v=>{mine.marks[x.key]=v;if(v==="todo"){delete mine.kept[x.key];delete mine.marks[x.key]}else mine.kept[x.key]={company:j.company,role:j.title,area:j.area,status:v,link:j.link,date:iso(new Date())};save();draw()}));
+ a.append(d,acts);return a}
+function goneCard(r){const a=el("article"),d=el("div");d.append(el("h3",r.role),el("p",r.company),el("p",`Marked ${day(r.date)}. No longer in the list of recent jobs.`,"soft"));a.append(d);
+ const acts=el("div",null,"acts");if(/^https:\/\//.test(r.link||""))acts.append(openLink(r.link));
+ acts.append(picker(TABS.slice(1,5),r.status,"Your status for "+r.role,v=>{mine.marks[r.key]=mine.kept[r.key].status=v;save();draw()}));a.append(acts);return a}
+function timeline(jobs){const box=$("timeline"),n=14,most=Math.max(1,...AREAS.flatMap(([k])=>[...Array(n)].map((_,i)=>jobs.filter(x=>x.job.area===k&&x.job.posted===back(i)).length)));
+ box.replaceChildren(...AREAS.map(([k,name])=>{const here=jobs.filter(x=>x.job.area===k),b=el("button",null,"track");b.type="button";b.setAttribute("aria-pressed",mine.area===k);
+  const l=el("span",null,"name"),lane=el("span",null,"lane");l.append(el("span",name),el("b",String(here.length),"num"));
+  for(let i=0;i<n;i++){const c=here.filter(x=>x.job.posted===back(i)).length;if(!c)continue;const clip=el("span",null,"clip"+(i===0?" today":""));clip.style.left=`calc(${(n-1-i)/n*100}% + 2px)`;clip.style.height=6+18*c/most+"px";clip.title=`${c} posted ${day(back(i))}`;lane.append(clip)}
+  b.append(l,lane);b.onclick=()=>{mine.area=mine.area===k?"":k;save();draw()};return b}));
+ const s=el("div",null,"scale"),r=el("div");r.append(el("span",day(back(13))),el("span","Today"));s.append(el("div",mine.area?"Click again for all":"Click to filter"),r);box.append(s)}
+function draw(){
+ const words=$("q").value.toLowerCase().split(/\s+/).filter(Boolean),hit=t=>words.every(w=>t.toLowerCase().includes(w)),since=back(Number(mine.days)),fresh24=Date.now()-864e5;let hidden=0;const open=[];
+ for(const [key,job] of Object.entries(data.jobs)){const st=stateCheck(job);if(st==="no"){hidden++;continue}
+  open.push({key,job,status:mine.marks[key]||"todo",fresh:job.found!==data.began&&Date.parse(job.found)>fresh24,notes:[...(st==="maybe"?["Listed only for other states. Check that yours is allowed"]:[]),...job.notes]})}
+ timeline(open);
+ const shown=open.filter(x=>(x.job.posted>=since||x.status!=="todo")&&(!mine.area||x.job.area===mine.area)&&(!$("type").value||x.job.type===$("type").value)&&(!$("entry").checked||x.job.level==="Entry level")&&(!$("strong").checked||x.job.match)&&(!$("paid").checked||x.job.pay_low!=null)&&hit([x.job.title,x.job.company,x.job.type,x.job.level,x.job.place,...x.job.skills,...x.job.extras,...x.notes].join(" ")));
+ const filters=$("type").value||$("entry").checked||$("strong").checked||$("paid").checked;
+ const gone=filters?[]:Object.entries(mine.kept).filter(([k,r])=>!data.jobs[k]&&(!mine.area||r.area===mine.area)&&hit(r.role+" "+r.company)).map(([key,r])=>({...r,key}));
+ const n=v=>v==="all"?shown.length:shown.filter(x=>x.status===v).length+gone.filter(r=>r.status===v).length;
+ $("tabs").replaceChildren(...TABS.map(([v,name])=>{const b=el("button",`${name} (${n(v)})`);b.setAttribute("aria-pressed",mine.view===v);b.onclick=()=>{mine.view=v;save();draw()};return b}));
+ const by=$("sort").value,newer=(a,b)=>b.job.posted.localeCompare(a.job.posted),skill=(a,b)=>b.job.skills.length-a.job.skills.length||newer(a,b);
+ const list=shown.filter(x=>mine.view==="all"||x.status===mine.view).sort(by==="new"?newer:by==="pay"?(a,b)=>yearly(b.job)-yearly(a.job)||newer(a,b):skill);
+ const rest=gone.filter(r=>r.status===mine.view).sort((a,b)=>b.date.localeCompare(a.date));
+ const cards=by==="area"?AREAS.flatMap(([k,name])=>{const g=list.filter(x=>x.job.area===k);return g.length?[el("h2",`${name} (${g.length})`,"area"),...g.map(jobCard)]:[]}):list.map(jobCard);
+ $("list").replaceChildren(...cards,...rest.map(goneCard));
+ $("count").textContent=(list.length+rest.length||!data.searched?"":words.length||filters||mine.area?"Nothing here matches your search or filters. ":"Nothing in this list right now. ")+(hidden?`${hidden} job${hidden>1?"s":""} hidden because the ad rules out ${mine.state}.`:"")}
+async function load(){try{const r=await fetch("jobs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;data=await r.json();
+  const when=new Date(data.searched),old=Date.now()-when>36*36e5;
+  $("when").textContent=`Last searched ${when.toLocaleString("en-US",{month:"long",day:"numeric",hour:"numeric",minute:"2-digit"})}. Watching ${Object.keys(data.sources).length-2} company sites and 2 job boards.`;
+  $("problems").replaceChildren(...(old?[el("p","The search has not run in over a day. Open the Actions tab on GitHub to check it.","warn")]:[]),...(data.problems.length?[el("p","Not checked in the last day: "+data.problems.map(p=>`${p.name} (${p.why})`).join(", ")+".","warn")]:[]));
+  draw()}catch(e){if(!data.searched)$("when").textContent="No jobs yet. The first search may still be running. Check the Actions tab on GitHub."}}
+const LI=q=>"https://www.linkedin.com/jobs/search/?f_E=1%2C2&f_WT=2&location=United%20States&keywords="+encodeURIComponent(q);
+[["Handshake","https://app.joinhandshake.com/"],["LinkedIn: social media",LI("social media")],["LinkedIn: content creator",LI("content creator")],["LinkedIn: video editor",LI("video editor")],["LinkedIn: digital marketing intern",LI("digital marketing intern")]].forEach(([n,u])=>{const o=el("a",n,"pill");o.href=u;o.target="_blank";o.rel="noopener noreferrer";$("more").append(o)});
+["",...STATES].forEach(s=>{const o=el("option",s||"Any");o.value=s;$("state").append(o)});
+const sync=()=>{$("state").value=mine.state;$("days").value=mine.days};sync();
+$("state").onchange=e=>{mine.state=e.target.value;save();draw()};$("days").onchange=e=>{mine.days=e.target.value;save();draw()};
+["q","type","sort","entry","strong","paid"].forEach(i=>$(i).addEventListener("input",draw));
+$("backup").onclick=()=>{const a=el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(mine)],{type:"application/json"}));a.download="digital-jobs-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+$("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const b=JSON.parse(await f.text());if(!b||typeof b.marks!=="object"||typeof b.kept!=="object"||Array.isArray(b.apps))throw 0;
+ mine.marks=Object.assign({},mine.marks,b.marks);mine.kept=Object.assign({},mine.kept,b.kept);mine.state=b.state||mine.state;save();sync();$("loaded").textContent="Your backup was loaded.";draw()}catch(err){$("loaded").textContent="That is not a backup from this page."}e.target.value=""};
+$("clear").onclick=()=>{if(confirm("Clear your saved and applied marks from this browser? This cannot be undone unless you have a backup.")){mine=blank();save();sync();$("loaded").textContent="Your marks were cleared.";draw()}};
+draw();load();setInterval(load,6e5);
+</script></body></html>
