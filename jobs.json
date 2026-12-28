@@ -1,177 +1,139 @@
 {
- "searched": "2026-12-28T11:02:12+00:00",
+ "searched": "2026-12-28T20:52:18+00:00",
  "began": "2026-12-23T19:25:26+00:00",
  "days": 14,
  "problems": [],
  "sources": {
   "Hootsuite": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Sprout Social": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Later": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Pinterest": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Reddit": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Discord": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "BuzzFeed": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Vox Media": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "DEPT": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Duolingo": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "MasterClass": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Newsela": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Thinkific": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Squarespace": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Webflow": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Figma": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Klaviyo": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Jobicy": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   },
   "Himalayas": {
-   "ok": "2026-12-28T11:02:12+00:00",
+   "ok": "2026-12-28T20:52:18+00:00",
    "why": ""
   }
  },
  "jobs": {
-  "dept|associatevisualdesigncreativeusremote|8500798": {
-   "title": "Associate, Visual Design - Creative - US Remote",
-   "company": "DEPT",
-   "place": "NY, US, CA, US, IL, US - Remote",
-   "posted": "2026-12-18",
-   "link": "https://job-boards.greenhouse.io/dept/jobs/8500798",
-   "source": "DEPT",
-   "via": "Company careers site",
-   "req": "8500798",
-   "area": "web",
-   "type": "Full time",
-   "level": "Entry level",
-   "years": 1,
-   "pay_low": 53000.0,
-   "pay_high": 128000.0,
-   "pay_unit": "year",
-   "skills": [
-    "Adobe",
-    "Accessibility",
-    "Google Workspace"
-   ],
-   "extras": [
-    "Figma",
-    "Articulate"
-   ],
-   "notes": [
-    "Asks for 1 year of experience"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [
-    "CA",
-    "IL",
-    "NY"
-   ],
-   "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
   "duolingo|creatorsocialmarketingmanager|8990927002": {
    "title": "Creator & Social Marketing Manager",
    "company": "Duolingo",
@@ -6580,6 +6542,130 @@
    "listed": [],
    "match": true,
    "found": "2026-12-28T11:02:12+00:00"
+  },
+  "rushstreetinteractive|digitalmediaspecialist": {
+   "title": "Digital Media Specialist",
+   "company": "Rush Street Interactive",
+   "place": "Remote: Canada,  USA",
+   "posted": "2026-12-28",
+   "link": "https://jobicy.com/jobs/172502-digital-media-specialist",
+   "source": "Jobicy",
+   "via": "Jobicy",
+   "area": "content",
+   "type": "Full time",
+   "level": "Early career",
+   "years": 3,
+   "pay_low": 70000.0,
+   "pay_high": 105000.0,
+   "pay_unit": "year",
+   "skills": [
+    "Social media platforms",
+    "Analytics",
+    "AI tools"
+   ],
+   "extras": [
+    "Meta Ads",
+    "Google Ads"
+   ],
+   "notes": [
+    "Asks for 3 years of experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-28T20:52:18+00:00"
+  },
+  "buxton|integratedmarketingspecialist": {
+   "title": "Integrated Marketing Specialist",
+   "company": "Buxton",
+   "place": "Remote: United States",
+   "posted": "2026-12-28",
+   "link": "https://himalayas.app/companies/buxton/jobs/integrated-marketing-specialist?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "marketing",
+   "type": "Full time",
+   "level": "Early career",
+   "years": 3,
+   "pay_low": 100000.0,
+   "pay_high": 110000.0,
+   "pay_unit": "year",
+   "skills": [
+    "Social strategy",
+    "Email newsletters",
+    "Analytics",
+    "Project management"
+   ],
+   "extras": [
+    "HubSpot",
+    "Salesforce"
+   ],
+   "notes": [
+    "Asks for 3 years of experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-28T20:52:18+00:00"
+  },
+  "traderinteractive|marketingcoordinatorpopsells": {
+   "title": "Marketing Coordinator (PoP Sells)",
+   "company": "Trader Interactive",
+   "place": "Remote: United States",
+   "posted": "2026-12-28",
+   "link": "https://himalayas.app/companies/trader-interactive/jobs/marketing-coordinator-pop-sells?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "marketing",
+   "type": "Full time",
+   "level": "Entry level",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Project management"
+   ],
+   "extras": [
+    "Canva"
+   ],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-28T20:52:18+00:00"
+  },
+  "talentjourney|juniorfrontenddeveloperfutureposition": {
+   "title": "Junior Frontend Developer - Future Position",
+   "company": "Talent Journey",
+   "place": "Remote: Afghanistan, Albania, Algeria, Andorra",
+   "posted": "2026-12-28",
+   "link": "https://himalayas.app/companies/talent-journey/jobs/junior-frontend-developer-future-position?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "web",
+   "type": "Full time",
+   "level": "Entry level",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Front-end web",
+    "UX design"
+   ],
+   "extras": [],
+   "notes": [
+    "Have a portfolio or work samples ready"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-28T20:52:18+00:00"
   }
  }
 }
