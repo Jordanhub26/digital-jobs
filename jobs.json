@@ -1,169 +1,139 @@
 {
- "searched": "2026-12-31T20:50:54+00:00",
+ "searched": "2027-01-01T10:55:38+00:00",
  "began": "2026-12-23T19:25:26+00:00",
  "days": 14,
  "problems": [],
  "sources": {
   "Hootsuite": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Sprout Social": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Later": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Pinterest": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Reddit": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Discord": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "BuzzFeed": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Vox Media": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "DEPT": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Duolingo": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "MasterClass": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Newsela": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Thinkific": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Squarespace": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Webflow": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Figma": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Klaviyo": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Jobicy": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   },
   "Himalayas": {
-   "ok": "2026-12-31T20:50:54+00:00",
+   "ok": "2027-01-01T10:55:38+00:00",
    "why": ""
   }
  },
  "jobs": {
-  "duolingo|creatorsocialmarketingmanager|8990927002": {
-   "title": "Creator & Social Marketing Manager",
-   "company": "Duolingo",
-   "place": "Remote",
-   "posted": "2026-12-17",
-   "link": "https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002",
-   "source": "Duolingo",
-   "via": "Company careers site",
-   "req": "8990927002",
-   "area": "social",
-   "type": "Full time",
-   "level": "Early career",
-   "years": 3,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Analytics"
-   ],
-   "extras": [],
-   "notes": [
-    "Asks for 3 years of experience",
-    "Have a portfolio or work samples ready"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
   "scan|digitalmarketingcoordinator": {
    "title": "Digital Marketing Coordinator",
    "company": "SCAN",
@@ -624,62 +594,6 @@
    "match": false,
    "found": "2026-12-23T19:25:26+00:00"
   },
-  "brandcoven|marketingassistant": {
-   "title": "Marketing Assistant",
-   "company": "Brandcoven",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/brandcoven/jobs/marketing-assistant?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "marketing",
-   "type": "Full time",
-   "level": "Entry level",
-   "years": 1,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Email newsletters"
-   ],
-   "extras": [],
-   "notes": [
-    "Asks for 1 year of experience"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "topnotchconsultancy|marketingspecialist": {
-   "title": "Marketing Specialist",
-   "company": "Top Notch Consultancy",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/top-notch-consultancy/jobs/marketing-specialist?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "marketing",
-   "type": "Full time",
-   "level": "Early career",
-   "years": 2,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Email newsletters"
-   ],
-   "extras": [],
-   "notes": [
-    "Asks for 2 years of experience"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
   "vallomedia|b2bsocialmediacontentstrategist": {
    "title": "B2B Social Media & Content Strategist",
    "company": "Vallo Media",
@@ -811,80 +725,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "electrify|socialmanagertherundown": {
-   "title": "Social Manager, The Rundown",
-   "company": "Electrify",
-   "place": "Remote: Canada, France, United Kingdom, United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/electrify/jobs/social-manager-the-rundown?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "social",
-   "type": "Full time",
-   "level": "Early career",
-   "years": 2,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Social media platforms",
-    "Social strategy",
-    "Copywriting",
-    "Email newsletters",
-    "Analytics",
-    "Accessibility",
-    "AI tools"
-   ],
-   "extras": [
-    "Canva",
-    "Figma"
-   ],
-   "notes": [
-    "Asks for 2 years of experience",
-    "Have a portfolio or work samples ready"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "isaiahhousetreatmentcenter|socialmediavideoeditingspecialist": {
-   "title": "Social Media & Video Editing Specialist",
-   "company": "Isaiah House Treatment Center",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/isaiah-house-treatment-center/jobs/social-media-video-editing-specialist?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "video",
-   "type": "Part time",
-   "level": "Early career",
-   "years": null,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Adobe",
-    "Video editing",
-    "Email newsletters",
-    "Analytics",
-    "Accessibility",
-    "Digital assets"
-   ],
-   "extras": [
-    "Canva",
-    "CapCut"
-   ],
-   "notes": [
-    "Have a portfolio or work samples ready"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-23T19:25:26+00:00"
   },
   "pivotpath|multimediaspecialist": {
@@ -1105,37 +945,6 @@
    "notes": [
     "Asks for 3 years of experience"
    ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "foundation|socialstrategistparttime": {
-   "title": "Social Strategist (part-time)",
-   "company": "Foundation",
-   "place": "Remote: Canada, Colombia, Poland, Portugal",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/foundationinc/jobs/social-strategist-part-time?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "social",
-   "type": "Part time",
-   "level": "Early career",
-   "years": null,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Video editing",
-    "Copywriting",
-    "Email newsletters",
-    "Analytics"
-   ],
-   "extras": [
-    "SEO"
-   ],
-   "notes": [],
    "out": [],
    "only": [],
    "listed": [],
@@ -1621,74 +1430,6 @@
    ],
    "extras": [],
    "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "sapiosciences|marketingassociate": {
-   "title": "Marketing Associate",
-   "company": "Sapio Sciences",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/sapio-sciences/jobs/marketing-associate?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "marketing",
-   "type": "Full time",
-   "level": "Entry level",
-   "years": null,
-   "pay_low": 70000.0,
-   "pay_high": 85000.0,
-   "pay_unit": "year",
-   "skills": [
-    "Social media platforms",
-    "Adobe",
-    "Video editing",
-    "Copywriting",
-    "Email newsletters",
-    "Website building",
-    "Accessibility",
-    "AI tools"
-   ],
-   "extras": [
-    "Canva",
-    "HubSpot",
-    "SEO",
-    "WordPress",
-    "Asana"
-   ],
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "churchofjesuschristoflatterdaysaints|communicationsspecialistbyupathwayworldwideparttimestudentemployee": {
-   "title": "Communications Specialist - BYU-Pathway Worldwide (Part-time, Student Employee)",
-   "company": "The Church of Jesus Christ of Latter-day Saints",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/the-church-of-jesus-christ-of-latter-day-saints/jobs/communications-specialist-byu-pathway-worldwide-part-time-student-employee?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "marketing",
-   "type": "Part time",
-   "level": "Entry level",
-   "years": null,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Copywriting",
-    "Project management"
-   ],
-   "extras": [],
-   "notes": [
-    "Have a portfolio or work samples ready"
-   ],
    "out": [],
    "only": [],
    "listed": [],
@@ -2431,8 +2172,8 @@
    "title": "Conversion Copywriter, Growth",
    "company": "Jerry",
    "place": "Remote: Canada, United States",
-   "posted": "2026-12-25",
-   "link": "https://himalayas.app/companies/jerry/jobs/conversion-copywriter-growth-4079432962?utm_source=api",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/jerry/jobs/conversion-copywriter-growth-9855158059?utm_source=api",
    "source": "Himalayas",
    "via": "Himalayas",
    "area": "content",
@@ -2465,8 +2206,8 @@
    "title": "Growth Copywriter",
    "company": "Jerry",
    "place": "Remote: Canada, United States",
-   "posted": "2026-12-25",
-   "link": "https://himalayas.app/companies/jerry/jobs/growth-copywriter-528417386?utm_source=api",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/jerry/jobs/growth-copywriter-6210152903?utm_source=api",
    "source": "Himalayas",
    "via": "Himalayas",
    "area": "content",
@@ -2987,65 +2728,6 @@
    "notes": [
     "Have a portfolio or work samples ready"
    ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "code|curriculumcontentdeveloper": {
-   "title": "Curriculum Content Developer",
-   "company": "Code",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/code/jobs/curriculum-content-developer?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "content",
-   "type": "Full time",
-   "level": "Early career",
-   "years": null,
-   "pay_low": 88200.0,
-   "pay_high": 111000.0,
-   "pay_unit": "year",
-   "skills": [
-    "Front-end web",
-    "AI tools"
-   ],
-   "extras": [],
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T19:25:26+00:00"
-  },
-  "moodybibleinstitute|instructionaldesigner": {
-   "title": "Instructional Designer",
-   "company": "Moody Bible Institute",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/moody-bible-institute/jobs/instructional-designer?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "learning",
-   "type": "Full time",
-   "level": "Early career",
-   "years": null,
-   "pay_low": 67000.0,
-   "pay_high": 75000.0,
-   "pay_unit": "year",
-   "skills": [
-    "Adobe",
-    "Accessibility",
-    "eLearning",
-    "AI tools",
-    "Project management"
-   ],
-   "extras": [
-    "Articulate"
-   ],
-   "notes": [],
    "out": [],
    "only": [],
    "listed": [],
@@ -3632,41 +3314,6 @@
    "listed": [],
    "match": false,
    "found": "2026-12-24T20:52:26+00:00"
-  },
-  "five9|graphicdesigner": {
-   "title": "Graphic Designer",
-   "company": "Five9",
-   "place": "Remote: USA",
-   "posted": "2026-12-24",
-   "link": "https://jobicy.com/jobs/171313-graphic-designer-2",
-   "source": "Jobicy",
-   "via": "Jobicy",
-   "area": "web",
-   "type": "Contract",
-   "level": "Early career",
-   "years": 2,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Adobe",
-    "AI tools",
-    "Project management"
-   ],
-   "extras": [
-    "Canva",
-    "Figma",
-    "Asana"
-   ],
-   "notes": [
-    "Asks for 2 years of experience",
-    "Have a portfolio or work samples ready"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-25T10:54:52+00:00"
   },
   "ascension|socialmediainterncommunications": {
    "title": "Social Media Intern, Communications",
@@ -4314,38 +3961,6 @@
    "match": false,
    "found": "2026-12-26T10:44:04+00:00"
   },
-  "hiwave|socialmediaintern": {
-   "title": "Social Media Intern",
-   "company": "HiWave",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/hiwave/jobs/social-media-intern?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "social",
-   "type": "Internship",
-   "level": "Entry level",
-   "years": null,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Social media platforms",
-    "Adobe",
-    "Social strategy"
-   ],
-   "extras": [
-    "Canva"
-   ],
-   "notes": [
-    "Pay is not listed, so ask if this internship is paid"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-26T20:45:46+00:00"
-  },
   "dcxph|homebasedpromotionalgraphicdesigner": {
    "title": "Home Based Promotional Graphic Designer",
    "company": "DCX PH",
@@ -4724,35 +4339,6 @@
     "Canva"
    ],
    "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-28T20:52:18+00:00"
-  },
-  "talentjourney|juniorfrontenddeveloperfutureposition": {
-   "title": "Junior Frontend Developer - Future Position",
-   "company": "Talent Journey",
-   "place": "Remote: Afghanistan, Albania, Algeria, Andorra",
-   "posted": "2026-12-28",
-   "link": "https://himalayas.app/companies/talent-journey/jobs/junior-frontend-developer-future-position?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "area": "web",
-   "type": "Full time",
-   "level": "Entry level",
-   "years": null,
-   "pay_low": null,
-   "pay_high": null,
-   "pay_unit": "",
-   "skills": [
-    "Front-end web",
-    "UX design"
-   ],
-   "extras": [],
-   "notes": [
-    "Have a portfolio or work samples ready"
-   ],
    "out": [],
    "only": [],
    "listed": [],
@@ -5775,6 +5361,454 @@
    "listed": [],
    "match": false,
    "found": "2026-12-31T20:50:54+00:00"
+  },
+  "harness|marketingcampaignsandprogramsassociate": {
+   "title": "Marketing Campaigns and Programs Associate",
+   "company": "Harness",
+   "place": "Remote: USA",
+   "posted": "2026-12-31",
+   "link": "https://jobicy.com/jobs/174049-marketing-campaigns-and-programs-associate-2",
+   "source": "Jobicy",
+   "via": "Jobicy",
+   "area": "marketing",
+   "type": "Full time",
+   "level": "Entry level",
+   "years": 1,
+   "pay_low": 79000.0,
+   "pay_high": 97000.0,
+   "pay_unit": "year",
+   "skills": [
+    "Project management"
+   ],
+   "extras": [],
+   "notes": [
+    "Asks for 1 year of experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "newrichnetwork|communitymanager": {
+   "title": "Community Manager",
+   "company": "Newrich Network",
+   "place": "Remote: United States",
+   "posted": "2026-12-31",
+   "link": "https://himalayas.app/companies/newrich-network/jobs/community-manager-261540868?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "social",
+   "type": "Full time",
+   "level": "Early career",
+   "years": 2,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "eLearning"
+   ],
+   "extras": [],
+   "notes": [
+    "Asks for 2 years of experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "pigment|inhousecreator": {
+   "title": "In-House Creator",
+   "company": "Pigment",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/pigment-is/jobs/in-house-creator?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "social",
+   "type": "Contract",
+   "level": "Entry level",
+   "years": null,
+   "pay_low": 12000.0,
+   "pay_high": 30000.0,
+   "pay_unit": "year",
+   "skills": [
+    "Social media platforms",
+    "Video editing",
+    "Copywriting"
+   ],
+   "extras": [],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "g2i|videoeditorandproducer": {
+   "title": "Video Editor and Producer",
+   "company": "G2i Inc.",
+   "place": "Remote: Canada, United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/g2i-inc/jobs/video-editor-and-producer?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "video",
+   "type": "Contract",
+   "level": "Early career",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [],
+   "extras": [
+    "CapCut"
+   ],
+   "notes": [
+    "Have a portfolio or work samples ready"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "classavo|classavostudentvideographer27": {
+   "title": "Classavo Student Videographer \u201927",
+   "company": "Classavo",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/classavo/jobs/classavo-student-videographer-27?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "video",
+   "type": "Full time",
+   "level": "Entry level",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Video editing"
+   ],
+   "extras": [],
+   "notes": [
+    "Have a portfolio or work samples ready"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "prismfly|contentcoordinator": {
+   "title": "Content Coordinator",
+   "company": "Prismfly",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/prismfly/jobs/content-coordinator?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "content",
+   "type": "Contract",
+   "level": "Entry level",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Social media platforms",
+    "Video editing"
+   ],
+   "extras": [
+    "Figma"
+   ],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "harmonic|digitalmarketingspecialist": {
+   "title": "Digital Marketing Specialist",
+   "company": "Harmonic",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/harmonic/jobs/digital-marketing-specialist?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "marketing",
+   "type": "Full time",
+   "level": "Early career",
+   "years": 3,
+   "pay_low": 105000.0,
+   "pay_high": 115000.0,
+   "pay_unit": "year",
+   "skills": [
+    "Adobe",
+    "Copywriting",
+    "Email newsletters",
+    "Analytics",
+    "Website building",
+    "Front-end web",
+    "UX design",
+    "AI tools"
+   ],
+   "extras": [
+    "Canva",
+    "Figma",
+    "HubSpot",
+    "Google Analytics",
+    "SEO"
+   ],
+   "notes": [
+    "Asks for 3 years of experience",
+    "Have a portfolio or work samples ready"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "basicstudios|writer": {
+   "title": "Writer",
+   "company": "BASIC Studios",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/basic-studios/jobs/writer?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "content",
+   "type": "Part time",
+   "level": "Early career",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Copywriting"
+   ],
+   "extras": [],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "hallfordtravels|remotetravelmarketingspecialist": {
+   "title": "Remote Travel Marketing Specialist",
+   "company": "Hallford Travels",
+   "place": "Remote: United States",
+   "posted": "2026-12-31",
+   "link": "https://himalayas.app/companies/hallford-travels/jobs/remote-travel-marketing-specialist?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "marketing",
+   "type": "Full time",
+   "level": "Early career",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Social strategy",
+    "Email newsletters",
+    "Analytics",
+    "Website building"
+   ],
+   "extras": [
+    "Google Analytics"
+   ],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "hallfordtravels|travelmarketingspecialistremote": {
+   "title": "Travel Marketing Specialist \u2013 Remote",
+   "company": "Hallford Travels",
+   "place": "Remote: United States",
+   "posted": "2026-12-31",
+   "link": "https://himalayas.app/companies/hallford-travels/jobs/travel-marketing-specialist-remote?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "marketing",
+   "type": "Full time",
+   "level": "Entry level",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [],
+   "extras": [],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "kidscreekchildrensclinic|remotecopywriterusacanada": {
+   "title": "Remote Copywriter (USA & Canada)",
+   "company": "Kids Creek Childrens Clinic",
+   "place": "Remote: Canada, United States",
+   "posted": "2026-12-29",
+   "link": "https://himalayas.app/companies/kids-creek-childrens-clinic/jobs/remote-copywriter-usa-canada?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "content",
+   "type": "Full time",
+   "level": "Early career",
+   "years": null,
+   "pay_low": 22.0,
+   "pay_high": 31.0,
+   "pay_unit": "hour",
+   "skills": [
+    "Copywriting",
+    "Project management"
+   ],
+   "extras": [],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "snapsupplements|creativestrategistcontentproducer": {
+   "title": "Creative Strategist & Content Producer",
+   "company": "Snap Supplements",
+   "place": "Remote: United States",
+   "posted": "2026-12-31",
+   "link": "https://himalayas.app/companies/snap-supplements/jobs/creative-strategist-content-producer?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "content",
+   "type": "Contract",
+   "level": "Early career",
+   "years": null,
+   "pay_low": 60000.0,
+   "pay_high": 84000.0,
+   "pay_unit": "year",
+   "skills": [
+    "Social media platforms",
+    "Adobe",
+    "Video editing",
+    "Accessibility",
+    "AI tools"
+   ],
+   "extras": [
+    "CapCut",
+    "Meta Ads"
+   ],
+   "notes": [
+    "Have a portfolio or work samples ready"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "g2i|uiuxgraphicandbranddesigner": {
+   "title": "UI/UX, Graphic and Brand Designer",
+   "company": "G2i Inc.",
+   "place": "Remote: Canada, United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/g2i-inc/jobs/ui-ux-graphic-and-brand-designer?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "web",
+   "type": "Contract",
+   "level": "Early career",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Adobe",
+    "UX design"
+   ],
+   "extras": [
+    "Figma"
+   ],
+   "notes": [
+    "Have a portfolio or work samples ready"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "basicstudios|websitemaster": {
+   "title": "Website Master",
+   "company": "BASIC Studios",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/basic-studios/jobs/website-master?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "web",
+   "type": "Part time",
+   "level": "Early career",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Copywriting",
+    "Website building"
+   ],
+   "extras": [
+    "WordPress"
+   ],
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
+  },
+  "avaryai|productdesignerintern": {
+   "title": "Product Designer Intern",
+   "company": "Avary.ai",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/avary-ai/jobs/product-designer-intern?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "area": "web",
+   "type": "Internship",
+   "level": "Entry level",
+   "years": null,
+   "pay_low": null,
+   "pay_high": null,
+   "pay_unit": "",
+   "skills": [
+    "Front-end web",
+    "UX design",
+    "Accessibility",
+    "AI tools"
+   ],
+   "extras": [
+    "Figma"
+   ],
+   "notes": [
+    "Pay is not listed, so ask if this internship is paid",
+    "Have a portfolio or work samples ready"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2027-01-01T10:55:38+00:00"
   }
  }
 }
